@@ -1,1509 +1,1291 @@
 {
-	"format": "BeepBox",
-	"version": 9,
-	"scale": "expert",
-	"key": "C",
-	"introBars": 0,
-	"loopBars": 4,
-	"beatsPerBar": 8,
-	"ticksPerBeat": 4,
-	"beatsPerMinute": 136,
-	"layeredInstruments": false,
-	"patternInstruments": false,
-	"channels": [
-		{
-			"type": "pitch",
-			"instruments": [
-				{
-					"type": "chip",
-					"volume": 80,
-					"eqFilter": [],
-					"effects": [
-						"reverb"
-					],
-					"reverb": 33,
-					"fadeInSeconds": 0,
-					"fadeOutTicks": 12,
-					"wave": "square",
-					"unison": "none",
-					"envelopes": []
-				}
-			],
-			"patterns": [
-				{
-					"notes": [
-						{
-							"pitches": [
-								72
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 2,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								76
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								79
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 10,
-									"pitchBend": 2,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								81
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": -3,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								79
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 18,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								76
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								74
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 1,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								75
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								76
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 2,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								79
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								84
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 11,
-									"pitchBend": -5,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								79
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								77
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 18,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								74
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								71
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								67
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								69
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 2,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								72
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								77
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 10,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								76
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								74
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 18,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								72
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								71
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								74
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								79
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 2,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								76
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								74
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 10,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								71
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								72
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 19,
-									"pitchBend": 4,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								84
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								72
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				}
-			],
-			"sequence": [
-				1,
-				2,
-				3,
-				4
-			],
-			"octaveScrollBar": 4
-		},
-		{
-			"type": "pitch",
-			"instruments": [
-				{
-					"type": "PWM",
-					"volume": 60,
-					"eqFilter": [],
-					"effects": [],
-					"fadeInSeconds": 0,
-					"fadeOutTicks": 6,
-					"pulseWidth": 12.5,
-					"envelopes": []
-				}
-			],
-			"patterns": [
-				{
-					"notes": [
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								62,
-								65
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								59,
-								62
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								59,
-								62
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								57,
-								60
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								57,
-								60
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								57,
-								62
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								59,
-								62
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								59,
-								65
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								59,
-								65
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								60,
-								64
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				}
-			],
-			"sequence": [
-				1,
-				2,
-				3,
-				4
-			],
-			"octaveScrollBar": 3
-		},
-		{
-			"type": "pitch",
-			"instruments": [
-				{
-					"type": "chip",
-					"volume": 100,
-					"eqFilter": [],
-					"effects": [],
-					"fadeInSeconds": 0,
-					"fadeOutTicks": 6,
-					"wave": "triangle",
-					"unison": "none",
-					"envelopes": []
-				}
-			],
-			"patterns": [
-				{
-					"notes": [
-						{
-							"pitches": [
-								36
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 3,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								43
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 11,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								36
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 19,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								38
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								43
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								36
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 3,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								40
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 11,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								43
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 19,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								31
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								33
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 3,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								40
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 11,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								38
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 19,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								43
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 27,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": [
-						{
-							"pitches": [
-								43
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 3,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								31
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 11,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								36
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 18,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								48
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								36
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						}
-					]
-				}
-			],
-			"sequence": [
-				1,
-				2,
-				3,
-				4
-			],
-			"octaveScrollBar": 1
-		},
-		{
-			"type": "drum",
-			"instruments": [
-				{
-					"type": "spectrum",
-					"volume": 80,
-					"eqFilter": [],
-					"preset": 965,
-					"effects": [
-						"chord type",
-						"note filter",
-						"reverb"
-					],
-					"chord": "strum",
-					"noteFilter": [
-						{
-							"type": "low-pass",
-							"cutoffHz": 3363.59,
-							"linearGain": 0.5
-						}
-					],
-					"reverb": 33,
-					"fadeInSeconds": 0,
-					"fadeOutTicks": 48,
-					"spectrum": [
-						0,
-						14,
-						29,
-						43,
-						43,
-						57,
-						86,
-						86,
-						71,
-						57,
-						57,
-						43,
-						43,
-						57,
-						86,
-						86,
-						43,
-						43,
-						71,
-						57,
-						57,
-						57,
-						57,
-						57,
-						86,
-						86,
-						71,
-						71,
-						71,
-						71
-					],
-					"envelopes": [
-						{
-							"target": "noteFilterAllFreqs",
-							"envelope": "twang 1"
-						}
-					]
-				}
-			],
-			"patterns": [
-				{
-					"notes": [
-						{
-							"pitches": [
-								0
-							],
-							"points": [
-								{
-									"tick": 0,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 2,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							],
-							"continuesLastPattern": false
-						},
-						{
-							"pitches": [
-								10
-							],
-							"points": [
-								{
-									"tick": 4,
-									"pitchBend": 0,
-									"volume": 67
-								},
-								{
-									"tick": 6,
-									"pitchBend": 0,
-									"volume": 67
-								}
-							]
-						},
-						{
-							"pitches": [
-								4
-							],
-							"points": [
-								{
-									"tick": 8,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 10,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								10
-							],
-							"points": [
-								{
-									"tick": 12,
-									"pitchBend": 0,
-									"volume": 67
-								},
-								{
-									"tick": 14,
-									"pitchBend": 0,
-									"volume": 67
-								}
-							]
-						},
-						{
-							"pitches": [
-								0
-							],
-							"points": [
-								{
-									"tick": 16,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 18,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								10
-							],
-							"points": [
-								{
-									"tick": 20,
-									"pitchBend": 0,
-									"volume": 67
-								},
-								{
-									"tick": 22,
-									"pitchBend": 0,
-									"volume": 67
-								}
-							]
-						},
-						{
-							"pitches": [
-								4
-							],
-							"points": [
-								{
-									"tick": 24,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 26,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								4
-							],
-							"points": [
-								{
-									"tick": 28,
-									"pitchBend": 0,
-									"volume": 100
-								},
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 100
-								}
-							]
-						},
-						{
-							"pitches": [
-								10
-							],
-							"points": [
-								{
-									"tick": 30,
-									"pitchBend": 0,
-									"volume": 67
-								},
-								{
-									"tick": 32,
-									"pitchBend": 0,
-									"volume": 67
-								}
-							]
-						}
-					]
-				},
-				{
-					"notes": []
-				},
-				{
-					"notes": []
-				},
-				{
-					"notes": []
-				}
-			],
-			"sequence": [
-				1,
-				1,
-				1,
-				1
-			]
-		}
-	]
+  "format": "BeepBox",
+  "version": 9,
+  "scale": "expert",
+  "key": "C",
+  "introBars": 0,
+  "loopBars": 4,
+  "beatsPerBar": 8,
+  "ticksPerBeat": 4,
+  "beatsPerMinute": 136,
+  "layeredInstruments": false,
+  "patternInstruments": false,
+  "channels": [
+    {
+      "type": "pitch",
+      "instruments": [
+        {
+          "type": "chip",
+          "volume": 80,
+          "eqFilter": [],
+          "effects": ["reverb"],
+          "reverb": 33,
+          "fadeInSeconds": 0,
+          "fadeOutTicks": 12,
+          "wave": "square",
+          "unison": "none",
+          "envelopes": []
+        }
+      ],
+      "patterns": [
+        {
+          "notes": [
+            {
+              "pitches": [72],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 2,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [76],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [79],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 10,
+                  "pitchBend": 2,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [81],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": -3,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [79],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 18,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [76],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [74],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 1,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [75],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [76],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 2,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [79],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [84],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 11,
+                  "pitchBend": -5,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [79],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [77],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 18,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [74],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [71],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [67],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [69],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 2,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [72],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [77],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 10,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [76],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [74],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 18,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [72],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [71],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [74],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [79],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 2,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [76],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [74],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 10,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [71],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [72],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 19,
+                  "pitchBend": 4,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [84],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [72],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sequence": [1, 2, 3, 4],
+      "octaveScrollBar": 4
+    },
+    {
+      "type": "pitch",
+      "instruments": [
+        {
+          "type": "PWM",
+          "volume": 60,
+          "eqFilter": [],
+          "effects": [],
+          "fadeInSeconds": 0,
+          "fadeOutTicks": 6,
+          "pulseWidth": 12.5,
+          "envelopes": []
+        }
+      ],
+      "patterns": [
+        {
+          "notes": [
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [62, 65],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [59, 62],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [59, 62],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [57, 60],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [57, 60],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [57, 62],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [59, 62],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [59, 65],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [59, 65],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [60, 64],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sequence": [1, 2, 3, 4],
+      "octaveScrollBar": 3
+    },
+    {
+      "type": "pitch",
+      "instruments": [
+        {
+          "type": "chip",
+          "volume": 100,
+          "eqFilter": [],
+          "effects": [],
+          "fadeInSeconds": 0,
+          "fadeOutTicks": 6,
+          "wave": "triangle",
+          "unison": "none",
+          "envelopes": []
+        }
+      ],
+      "patterns": [
+        {
+          "notes": [
+            {
+              "pitches": [36],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 3,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [43],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 11,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [36],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 19,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [38],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [43],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [36],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 3,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [40],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 11,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [43],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 19,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [31],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [33],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 3,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [40],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 11,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [38],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 19,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [43],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 27,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": [
+            {
+              "pitches": [43],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 3,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [31],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 11,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [36],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 18,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [48],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [36],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sequence": [1, 2, 3, 4],
+      "octaveScrollBar": 1
+    },
+    {
+      "type": "drum",
+      "instruments": [
+        {
+          "type": "spectrum",
+          "volume": 80,
+          "eqFilter": [],
+          "preset": 965,
+          "effects": ["chord type", "note filter", "reverb"],
+          "chord": "strum",
+          "noteFilter": [
+            {
+              "type": "low-pass",
+              "cutoffHz": 3363.59,
+              "linearGain": 0.5
+            }
+          ],
+          "reverb": 33,
+          "fadeInSeconds": 0,
+          "fadeOutTicks": 48,
+          "spectrum": [
+            0, 14, 29, 43, 43, 57, 86, 86, 71, 57, 57, 43, 43, 57, 86, 86, 43,
+            43, 71, 57, 57, 57, 57, 57, 86, 86, 71, 71, 71, 71
+          ],
+          "envelopes": [
+            {
+              "target": "noteFilterAllFreqs",
+              "envelope": "twang 1"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        {
+          "notes": [
+            {
+              "pitches": [0],
+              "points": [
+                {
+                  "tick": 0,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 2,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ],
+              "continuesLastPattern": false
+            },
+            {
+              "pitches": [10],
+              "points": [
+                {
+                  "tick": 4,
+                  "pitchBend": 0,
+                  "volume": 67
+                },
+                {
+                  "tick": 6,
+                  "pitchBend": 0,
+                  "volume": 67
+                }
+              ]
+            },
+            {
+              "pitches": [4],
+              "points": [
+                {
+                  "tick": 8,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 10,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [10],
+              "points": [
+                {
+                  "tick": 12,
+                  "pitchBend": 0,
+                  "volume": 67
+                },
+                {
+                  "tick": 14,
+                  "pitchBend": 0,
+                  "volume": 67
+                }
+              ]
+            },
+            {
+              "pitches": [0],
+              "points": [
+                {
+                  "tick": 16,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 18,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [10],
+              "points": [
+                {
+                  "tick": 20,
+                  "pitchBend": 0,
+                  "volume": 67
+                },
+                {
+                  "tick": 22,
+                  "pitchBend": 0,
+                  "volume": 67
+                }
+              ]
+            },
+            {
+              "pitches": [4],
+              "points": [
+                {
+                  "tick": 24,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 26,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [4],
+              "points": [
+                {
+                  "tick": 28,
+                  "pitchBend": 0,
+                  "volume": 100
+                },
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 100
+                }
+              ]
+            },
+            {
+              "pitches": [10],
+              "points": [
+                {
+                  "tick": 30,
+                  "pitchBend": 0,
+                  "volume": 67
+                },
+                {
+                  "tick": 32,
+                  "pitchBend": 0,
+                  "volume": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "notes": []
+        },
+        {
+          "notes": []
+        },
+        {
+          "notes": []
+        }
+      ],
+      "sequence": [1, 1, 1, 1]
+    }
+  ]
 }

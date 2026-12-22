@@ -26,11 +26,11 @@ audio.onplay = () => {
   if (!audioCtx) {
     audioCtx = new AudioContext();
 
-    const source = audioCtx.createMediaElementSource(audio); // audio source
+    const source = audioCtx.createMediaElementSource(audio); 
     analyzer = audioCtx.createAnalyser();
 
     source.connect(analyzer);
-    analyzer.connect(audioCtx.destination); //
+    analyzer.connect(audioCtx.destination); 
 
     analyzer.fftSize = 512;
     analyzer.smoothingTimeConstant = 0.6;
@@ -49,7 +49,7 @@ function draw() {
   const centerX = canvas.width / 2;
   const centerY = canvas.height / 2;
   const radius = Math.min(centerX, centerY) * 0.4;
-  const bars = Math.floor(data.length * 0.7); // ignore silent top 30%
+  const bars = Math.floor(data.length * 0.7); 
   const barWidth = (2 * Math.PI * radius) / bars;
 
   ctx.save();

@@ -3,14 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Audio Visualizer</title>
     <link rel="stylesheet" href="src/main.css" />
     <script src="src/script.js" defer></script>
   </head>
   <body>
     <canvas id="canvas" width="800" height="300"></canvas>
     <input type="file" id="file" accept="audio/*" />
-      <audio id="audio" src="BeepBox-Song.mp3" controls loop></audio>
-
+    <audio id="audio" src="BeepBox-Song.mp3" controls loop autoplay></audio>
   </body>
 </html>
