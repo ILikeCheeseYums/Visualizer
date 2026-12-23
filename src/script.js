@@ -26,11 +26,11 @@ audio.onplay = () => {
   if (!audioCtx) {
     audioCtx = new AudioContext();
 
-    const source = audioCtx.createMediaElementSource(audio); 
+    const source = audioCtx.createMediaElementSource(audio);
     analyzer = audioCtx.createAnalyser();
 
     source.connect(analyzer);
-    analyzer.connect(audioCtx.destination); 
+    analyzer.connect(audioCtx.destination);
 
     analyzer.fftSize = 512;
     analyzer.smoothingTimeConstant = 0.6;
@@ -45,11 +45,12 @@ audio.onplay = () => {
 function draw() {
   time += 0.5;
   analyzer.getByteFrequencyData(data);
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = `hsl(${time*2 % 360}, 40%, 60%)`;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
   const centerX = canvas.width / 2;
   const centerY = canvas.height / 2;
   const radius = Math.min(centerX, centerY) * 0.4;
-  const bars = Math.floor(data.length * 0.7); 
+  const bars = Math.floor(data.length * 0.7);
   const barWidth = (2 * Math.PI * radius) / bars;
 
   ctx.save();

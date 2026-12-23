@@ -17,3 +17,5 @@
 ### Personal Note
 
 - I honestly wanted to try out a quick interactive project with canvas like this for a while now after doing so many only look good shader projects on hackclub's shadergator
+
+### Advent's Guide was used as the reference for this

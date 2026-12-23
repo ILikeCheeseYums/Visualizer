@@ -24,7 +24,7 @@ input {
     position: fixed;
     left: 0;
     top: 0;
-    background-color: black;
+    background-color: hsla(0, 0%, 0%, 0.458);
     display: block;
     width: 100vw;
 }
