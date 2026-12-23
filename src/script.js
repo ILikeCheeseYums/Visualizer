@@ -45,7 +45,7 @@ audio.onplay = () => {
 function draw() {
   time += 0.5;
   analyzer.getByteFrequencyData(data);
-  ctx.fillStyle = `hsl(${time*2 % 360}, 40%, 60%)`;
+  ctx.fillStyle = `hsl(${time*2 % 360}, 40%, 40%)`;
   ctx.fillRect(0, 0, canvas.width, canvas.height);
   const centerX = canvas.width / 2;
   const centerY = canvas.height / 2;
