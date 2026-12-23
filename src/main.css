@@ -25,6 +25,8 @@ input {
     left: 0;
     top: 0;
     background-color: black;
+    display: block;
+    width: 100vw;
 }
 
 audio {
